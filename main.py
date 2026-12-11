@@ -59,7 +59,7 @@ class BMI:
             else:
                 messagebox.showinfo("BMI Category", "You are obese class 3")
         except ValueError:
-            messagebox.showerror("Error", "Lütfen geçerli sayısal değerler girin!")
+            messagebox.showerror("Error", "Please enter a Valid Number!")
 
     def run(self):
         self.root.mainloop()
